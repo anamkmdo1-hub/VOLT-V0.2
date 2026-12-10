@@ -1,7 +1,7 @@
 {
-  "name": "layan",
+  "name": "volt-salla-theme",
   "version": "1.0.0",
-  "description": "Layan - a Salla React theme",
+  "description": "Volt V-0.2 - a customizable Salla React theme for electronics stores",
   "type": "module",
   "scripts": {
     "dev": "vite dev",

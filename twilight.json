@@ -2,10 +2,10 @@
   "type": "react",
   "name": {
     "ar": "فولت V-0.2",
-    "en": "Volt-V.0.2"
+    "en": "Volt V-0.2"
   },
-  "repository": "",
-  "author_email": "support@example.com",
+  "repository": "https://github.com/anamkmdo1-hub/VOLT-V0.2",
+  "author_email": "mohamedyot1p@gmail.com",
   "features": [
     "mega-menu",
     "fonts",
@@ -484,7 +484,7 @@
       "type": "static",
       "format": "title",
       "id": "layan-title-identity",
-      "value": "<div class='rounded-lg' style='background-color: #7c5cff; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية ليان: الشكل العام</h6></div>",
+      "value": "<div class='rounded-lg' style='background-color: #7c5cff; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية فولت: الشكل العام</h6></div>",
       "variant": "h6"
     },
     {
@@ -643,7 +643,7 @@
       "type": "static",
       "format": "title",
       "id": "layan-title-announce",
-      "value": "<div class='rounded-lg' style='background-color: #7c5cff; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية ليان: شريط الإعلان العلوي</h6></div>",
+      "value": "<div class='rounded-lg' style='background-color: #7c5cff; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية فولت: شريط الإعلان العلوي</h6></div>",
       "variant": "h6"
     },
     {
@@ -2513,8 +2513,8 @@
     {
       "key": "5f0c4a52-3b8e-4d57-9a1e-6c2d8a9b7e10",
       "title": {
-        "en": "Layan Hero",
-        "ar": "ليان: واجهة رئيسية"
+        "en": "Volt Hero",
+        "ar": "فولت: واجهة رئيسية"
       },
       "icon": "sicon-image",
       "path": "home.layan-hero",
