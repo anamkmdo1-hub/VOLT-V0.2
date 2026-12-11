@@ -1,3 +1,10 @@
+@font-face{font-family:'Plex Volt';font-weight:400;font-display:swap;src:url('../../assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:'Plex Volt';font-weight:400;font-display:swap;src:url('../../assets/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F;}
+@font-face{font-family:'Plex Volt';font-weight:500;font-display:swap;src:url('../../assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:'Plex Volt';font-weight:500;font-display:swap;src:url('../../assets/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F;}
+@font-face{font-family:'Plex Volt';font-weight:600;font-display:swap;src:url('../../assets/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:'Plex Volt';font-weight:600;font-display:swap;src:url('../../assets/fonts/ibm-plex-sans-arabic-latin-600-normal.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F;}
+
 /*
  * Layan identity layer.
  * Every look the merchant can switch in the dashboard (radius, buttons, cards,
@@ -6,21 +13,23 @@
  */
 
 .app-inner {
-  --layan-radius: 16px;
-  --layan-btn-radius: 9999px;
-  --layan-surface: #ffffff;
+  --layan-radius: 12px;
+  --layan-btn-radius: 10px;
+  --layan-surface: #f5f7fa;
+  --layan-ink: #111827;
+  --layan-hairline: rgba(17, 24, 39, 0.08);
   --s-radius: var(--layan-radius);
   background-color: var(--layan-surface);
 }
 
 /* Corners */
-.layan-radius--soft { --layan-radius: 16px; }
-.layan-radius--round { --layan-radius: 28px; }
-.layan-radius--sharp { --layan-radius: 4px; }
+.layan-radius--soft { --layan-radius: 12px; }
+.layan-radius--round { --layan-radius: 24px; }
+.layan-radius--sharp { --layan-radius: 2px; }
 
 /* Buttons */
 .layan-btn--pill { --layan-btn-radius: 9999px; }
-.layan-btn--rounded { --layan-btn-radius: var(--layan-radius); }
+.layan-btn--rounded { --layan-btn-radius: max(2px, calc(var(--layan-radius) - 2px)); }
 .layan-btn--square { --layan-btn-radius: 2px; }
 
 .app-inner {
@@ -35,15 +44,15 @@
 
 /* Surface tone */
 .layan-tone--white { --layan-surface: #ffffff; }
-.layan-tone--warm { --layan-surface: #fbf7f1; }
-.layan-tone--cool { --layan-surface: #f3f6fb; }
+.layan-tone--warm { --layan-surface: #f7f4ee; }
+.layan-tone--cool { --layan-surface: #f5f7fa; }
 
 /* Product cards */
 .app-inner {
   .s-product-card-entry {
     border-radius: var(--layan-radius);
     background-color: #fff;
-    transition: box-shadow 0.25s ease, transform 0.25s ease;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
   }
   .s-product-card-image,
   .s-product-card-image img {
@@ -51,12 +60,12 @@
   }
 }
 .layan-card--shadow .s-product-card-entry {
-  box-shadow: 0 6px 24px rgba(28, 18, 64, 0.07);
+  box-shadow: 0 2px 12px rgba(17, 24, 39, 0.06);
   border: 0;
 }
 .layan-card--border .s-product-card-entry {
   box-shadow: none;
-  border: 1px solid rgba(28, 18, 64, 0.1);
+  border: 1px solid var(--layan-hairline);
 }
 .layan-card--flat .s-product-card-entry {
   box-shadow: none;
@@ -68,12 +77,12 @@
 .layan-hover-zoom .s-product-card-image {
   overflow: hidden;
   img {
-    transition: transform 0.5s ease;
+    transition: transform 0.3s ease;
   }
 }
 @media (hover: hover) {
   .layan-hover-zoom .s-product-card-entry:hover .s-product-card-image img {
-    transform: scale(1.06);
+    transform: scale(1.03);
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -93,7 +102,7 @@
   min-height: 38px;
   padding: 6px 16px;
   font-size: 0.8125rem;
-  font-weight: 700;
+  font-weight: 500;
   text-align: center;
   line-height: 1.5;
 
@@ -109,7 +118,7 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  background-color: #2b2350;
+  background-color: #11141c;
   background-size: cover;
   background-position: center;
   color: #fff;
@@ -147,14 +156,14 @@
 
   &__title {
     font-size: clamp(1.75rem, 4.5vw, 3.25rem);
-    font-weight: 800;
-    line-height: 1.25;
+    font-weight: 600;
+    line-height: 1.4;
     max-width: 18ch;
   }
 
   &__desc {
     font-size: clamp(1rem, 1.6vw, 1.2rem);
-    line-height: 1.8;
+    line-height: 1.7;
     max-width: 46ch;
     opacity: 0.92;
   }
@@ -166,10 +175,26 @@
     margin-top: 8px;
     padding: 13px 32px;
     background: #fff;
-    color: #1c1240;
-    font-weight: 800;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: #111827;
+    font-weight: 500;
+    transition: background-color 0.15s ease;
 
-    &:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25); }
+    &:hover { background: #eef0f5; }
+  }
+}
+
+/* Typography: Plex for Arabic and Latin, tabular figures for prices */
+.layan-font-plex {
+  font-family: 'Plex Volt', var(--font-main), sans-serif;
+}
+.app-inner {
+  .s-product-card-price,
+  .s-product-card-sale-price,
+  .s-product-card-starting-price,
+  .total-price {
+    font-variant-numeric: tabular-nums;
+  }
+  .s-product-card-content-title a {
+    font-weight: 500;
   }
 }

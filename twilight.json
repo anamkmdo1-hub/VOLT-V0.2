@@ -2,10 +2,10 @@
   "type": "react",
   "name": {
     "ar": "فولت V-0.2",
-    "en": "Volt-V.0.2"
+    "en": "Volt V-0.2"
   },
-  "repository": "",
-  "author_email": "support@example.com",
+  "repository": "https://github.com/anamkmdo1-hub/VOLT-V0.2",
+  "author_email": "mohamedyot1p@gmail.com",
   "features": [
     "mega-menu",
     "fonts",
@@ -484,7 +484,7 @@
       "type": "static",
       "format": "title",
       "id": "layan-title-identity",
-      "value": "<div class='rounded-lg' style='background-color: #7c5cff; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية ليان: الشكل العام</h6></div>",
+      "value": "<div class='rounded-lg' style='background-color: #111827; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية فولت: الشكل العام</h6></div>",
       "variant": "h6"
     },
     {
@@ -532,9 +532,9 @@
       "required": true,
       "selected": [
         {
-          "label": "كبسولة",
-          "value": "pill",
-          "key": "layan_button_style-pill"
+          "label": "مستدير",
+          "value": "rounded",
+          "key": "layan_button_style-rounded"
         }
       ],
       "options": [
@@ -566,9 +566,9 @@
       "required": true,
       "selected": [
         {
-          "label": "ظل ناعم",
-          "value": "shadow",
-          "key": "layan_card_style-shadow"
+          "label": "إطار خفيف",
+          "value": "border",
+          "key": "layan_card_style-border"
         }
       ],
       "options": [
@@ -600,9 +600,9 @@
       "required": true,
       "selected": [
         {
-          "label": "أبيض نقي",
-          "value": "white",
-          "key": "layan_surface_tone-white"
+          "label": "بارد (رمادي مزرق)",
+          "value": "cool",
+          "key": "layan_surface_tone-cool"
         }
       ],
       "options": [
@@ -635,6 +635,17 @@
       "selected": true
     },
     {
+      "type": "boolean",
+      "icon": "sicon-text-size",
+      "label": "خط IBM Plex Sans Arabic",
+      "description": "يستخدم خط الثيم بدل خط المتجر المختار من إعدادات الخطوط.",
+      "id": "layan_font_plex",
+      "format": "switch",
+      "required": false,
+      "value": true,
+      "selected": true
+    },
+    {
       "type": "static",
       "id": "layan-line1",
       "format": "line"
@@ -643,7 +654,7 @@
       "type": "static",
       "format": "title",
       "id": "layan-title-announce",
-      "value": "<div class='rounded-lg' style='background-color: #7c5cff; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية ليان: شريط الإعلان العلوي</h6></div>",
+      "value": "<div class='rounded-lg' style='background-color: #111827; display: flex; justify-content: center; align-items: center;padding: 15px;margin-bottom: 20px !important; flex-direction: column;gap: 15px;'><h6 style='color: #ffffff;font-size: 15px; font-weight: bold;'>هوية فولت: شريط الإعلان العلوي</h6></div>",
       "variant": "h6"
     },
     {
@@ -700,7 +711,7 @@
       "id": "layan_announce_bg",
       "format": "color",
       "required": false,
-      "value": "#7c5cff",
+      "value": "#111827",
       "conditions": [
         {
           "id": "layan_announce_enabled",
@@ -716,7 +727,7 @@
       "id": "layan_announce_color",
       "format": "color",
       "required": false,
-      "value": "#ffffff",
+      "value": "#f2f4f8",
       "conditions": [
         {
           "id": "layan_announce_enabled",
@@ -2648,7 +2659,7 @@
           "id": "overlay_color",
           "format": "color",
           "required": false,
-          "value": "#1c1240"
+          "value": "#0b0d14"
         },
         {
           "id": "overlay_strength",
@@ -2678,7 +2689,7 @@
   ],
   "support_url": "https://salla.com/",
   "description": {
-    "ar": "ثيم لمتاجر الإلكترونيات قابل للتخصيص بالكامل: ألوان وخطوط وزوايا وأزرار وبطاقات، شريط إعلان وقسم رئيسي جذاب، ويدعم العربية والجوال.",
-    "en": "A fully customizable theme for electronics stores: colors, fonts, corners, buttons, cards, an announcement bar and a striking hero block, with Arabic RTL and mobile support."
+    "ar": "ثيم لمتاجر الإلكترونيات قابل للتخصيص: لون الهوية وزوايا وأزرار وبطاقات وشريط إعلان وبانر رئيسي، بدعم كامل للعربية والجوال.",
+    "en": "A customizable theme for electronics stores: brand color, corners, buttons, cards, an announcement bar and a hero banner, with full Arabic RTL and mobile support."
   }
 }

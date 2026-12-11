@@ -13,8 +13,8 @@ export function AnnouncementBar() {
 
   const url = typeof s.layan_announce_url === 'string' ? s.layan_announce_url.trim() : '';
   const style = {
-    backgroundColor: color(s.layan_announce_bg, '#7c5cff'),
-    color: color(s.layan_announce_color, '#ffffff'),
+    backgroundColor: color(s.layan_announce_bg, '#111827'),
+    color: color(s.layan_announce_color, '#f2f4f8'),
   };
 
   return (

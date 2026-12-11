@@ -176,10 +176,11 @@ export function ThemeLayout({ children }: ThemeLayoutProps) {
   const st = (theme?.settings ?? {}) as Record<string, unknown>;
   const layanClasses = [
     `layan-radius--${layanOption(st.layan_radius, ['soft', 'round', 'sharp'] as const, 'soft')}`,
-    `layan-btn--${layanOption(st.layan_button_style, ['pill', 'rounded', 'square'] as const, 'pill')}`,
-    `layan-card--${layanOption(st.layan_card_style, ['shadow', 'border', 'flat'] as const, 'shadow')}`,
-    `layan-tone--${layanOption(st.layan_surface_tone, ['white', 'warm', 'cool'] as const, 'white')}`,
+    `layan-btn--${layanOption(st.layan_button_style, ['pill', 'rounded', 'square'] as const, 'rounded')}`,
+    `layan-card--${layanOption(st.layan_card_style, ['shadow', 'border', 'flat'] as const, 'border')}`,
+    `layan-tone--${layanOption(st.layan_surface_tone, ['white', 'warm', 'cool'] as const, 'cool')}`,
     st.layan_hover_zoom === false ? '' : 'layan-hover-zoom',
+    st.layan_font_plex === false ? '' : 'layan-font-plex',
   ]
     .filter(Boolean)
     .join(' ');

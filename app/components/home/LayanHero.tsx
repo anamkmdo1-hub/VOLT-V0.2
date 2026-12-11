@@ -31,7 +31,7 @@ const HEX = /^#[0-9a-f]{3,8}$/i;
 export const LayanHero = memo(function LayanHero({ data }: LayanHeroProps) {
   const align = pick(data.align, ['start', 'center', 'end'] as const, 'start');
   const height = pick(data.height, ['sm', 'md', 'lg'] as const, 'md');
-  const overlay = HEX.test(data.overlay_color ?? '') ? (data.overlay_color as string) : '#1c1240';
+  const overlay = HEX.test(data.overlay_color ?? '') ? (data.overlay_color as string) : '#0b0d14';
   const strength = Math.min(90, Math.max(0, Number(data.overlay_strength ?? 45) || 0));
 
   if (!data.image && !data.title) return null;
